@@ -38,7 +38,9 @@ Input the following as our IP preferences: -
 -	Default Gateway **192.168.202.1**
 -	Preferred DNS server **192.168.202.2**
 -	Alternate DNS **8.8.8.8**
+-	
   ![](images/Network_IP_Assigning.png)
+ 	
  	![](images/Server_IP.png) 
 
 You will notice that the adapters status is still down. This is because the Server cannot communicate with the Host machine network.
@@ -46,14 +48,19 @@ You will notice that the adapters status is still down. This is because the Serv
 To ensure the Adapter changes state to up we will need to go to the VMware Network Settings.
 
 On the top left tool bar of the Vmware Click on the **VM** tab Scroll down and find **Settings**.
+
 ![](images/VM_toolbar.png) 
+
 Click on the **Network Adapter** setting and Toggle on **Custom** adapter setting choose **Vmnet0** as the default adapter.
+
 ![](images/Network_Adapter_Setting.png) 
 
 Go back to the VMware Tool bar and Click on the **Edit** tab
+
 ![](images/Edit_tab.png) 
 
 Go to **Virtual Network Editor**, and ensure that the adapter Vmnet0 is on the same VLan network as our server which is **x.x.202.0.** If not, click on the **Change settings** button and change the IP address to **192.168.202.0 /24.**  Click on Apply and Exit
+
 ![](images/Virtual_network_editor_settings.png) 
 
 Check on the adapter status in control panel and it should have the media state to Connected.
@@ -71,21 +78,26 @@ Click on **Next** till we get to the **Installation Page** then Click on **Insta
 
 4.	Our next step is to add Organizational units and Users.
 On our Dashboard locate the Dashboard Tool bar and click on **Tools**, then Right click on **Active Directory Users and Computers**
+
 ![](images/Dashboard.png)
 
 A box will appear where you will see the Domain we created earlier being listed
 Go to the domain highlight and right click it
 Then go to **New** then **Organizational Units**
 A new window will appear and we will name it **HR**, do the same for IT and STOREs
+
 ![](images/Organizational_units.png) 
 
 To add the **Users**,
 Right click on the OUs created, go to **New**, then User.
+
 ![](images/Adding%20users.png) 
+
 Add your details, password then save
+
 ![](images/User_details.png) 
 
-## -After entering your Users, ensure they are listed on their respective OU’s.
+**-After entering your Users, ensure they are listed on their respective OU’s.**
 
 
 
@@ -113,15 +125,17 @@ Under the **Computer name**, Click on the **change** button
 Toggle on **domain** option which is under **Member of** and Enter the domain e.g. **Automation.com**
 ![](images/domain.png) 
 
-## A dialog box will appear and require you to enter a username and password
+**A dialog box will appear and require you to enter a username and password**
 
 Enter the domain **Administrator username** and its **password** to be logged in. e.g. **Administrator**
 After the credentials are okay and you’ve been welcomed to join the domain 
 (images/Welcome.png) 
 the computer will **restart** and then you will **switch user** 
+
 ![](images/switch_user.png) 
 
 and **input**the User details which we created and it should be able to log you in
+
 ![](images/User_login.png) 
 
  
