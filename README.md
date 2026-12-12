@@ -39,7 +39,7 @@ Input the following as our IP preferences: -
 -	Preferred DNS server **192.168.202.2**
 -	Alternate DNS **8.8.8.8**
 -	
-  ![](images/Network_IP_Assigning.png)
+  ![](images/Network_ IP _Assigning.png)
  	
  	![](images/Server_IP.png) 
 
@@ -134,7 +134,7 @@ the computer will **restart** and then you will **switch user**
 
 ![](images/switch_user.png) 
 
-and **input**the User details which we created and it should be able to log you in
+and **input** the User details which we created and it should be able to log you in
 
 ![](images/User_login.png) 
 
