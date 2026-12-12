@@ -39,7 +39,7 @@ Input the following as our IP preferences: -
 -	Preferred DNS server **192.168.202.2**
 -	Alternate DNS **8.8.8.8**
 -	
-  ![](images/Network_ IP _Assigning.png)
+  ![](images/Network_IP_Assigning.png)
  	
  	![](images/Server_IP.png) 
 
